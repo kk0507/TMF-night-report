@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "day_close": true,
+  "date": "2026-12-01",
+  "day_close": false,
   "night_check": false,
-  "night_close": false
+  "night_close": true
 }
