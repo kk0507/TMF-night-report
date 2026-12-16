@@ -48,8 +48,9 @@
       "stop": 38735.04,
       "entry_session": "2026-11-18T15:00:00+08:00",
       "exit": 38735,
-      "exit_reason": "跌破停損 38,735"
+      "exit_reason": "跌破停損 38,735",
+      "settle": 36824.0
     }
   ],
-  "final_sent": false
+  "final_sent": true
 }
